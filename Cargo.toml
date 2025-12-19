@@ -1,0 +1,11 @@
+[package]
+name = "kcs"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Tiny TUI helper to browse and switch Kubernetes contexts."
+
+[dependencies]
+anyhow = "1.0.100"
+crossterm = "0.29.0"
+ratatui = "0.29.0"
